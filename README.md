@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Rodrigo 👋
 
-<!--
-**RodrigoPereyraDev/RodrigoPereyraDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería Electrónica en la PUCP** (8.º ciclo), en Lima, Perú.
+Me gusta programar, trabajar con datos y explicar temas técnicos con claridad.
 
-Here are some ideas to get you started:
+### 🛠️ Lo que uso
+Python · SQL (MySQL, SQLite) · C/C++ · Git · Linux · Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Proyectos
+**[Sintetizador híbrido analógico-digital](https://github.com/RodrigoPereyraDev/hybrid-analog-synthesizer)**: Arduino Nano, etapas analógicas simuladas en LTspice y PCBs en EasyEDA.
+
+**Proyecto final de CS50 SQL** *(en progreso)*
+
+### 🌱 Ahora mismo
+Terminando **CS50 SQL** (Harvard) y buscando prácticas en **TI, análisis de datos o soporte técnico-comercial**.
+
+### 📫 Contacto
+[LinkedIn](https://www.linkedin.com/in/rodrigo-pereyra-briceno/)
