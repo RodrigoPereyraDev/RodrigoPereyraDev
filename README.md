@@ -4,7 +4,7 @@ Estudiante de **Ingeniería Electrónica en la PUCP** (8.º ciclo), en Lima, Per
 Me gusta programar, trabajar con datos y explicar temas técnicos con claridad.
 
 ### 🛠️ Lo que uso
-Python · SQL (MySQL, SQLite) · C/C++ · Git · Linux · Excel
+Python · SQL (MySQL, SQLite) · C/C++ · Git · Linux 
 
 ### 📂 Proyectos
 **[Sintetizador híbrido analógico-digital](https://github.com/RodrigoPereyraDev/hybrid-analog-synthesizer)**: Arduino Nano, etapas analógicas simuladas en LTspice y PCBs en EasyEDA.
